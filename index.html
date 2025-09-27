@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Online Food Ordering App</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 20px;
+    }
+    .menu-item {
+      border: 1px solid #ccc;
+      margin-bottom: 10px;
+      padding: 10px;
+      border-radius: 5px;
+    }
+    .menu-item button {
+      margin-top: 5px;
+    }
+    #bill {
+      margin-top: 20px;
+      white-space: pre-line;
+      font-family: monospace;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>🍔 Zomato - Food Menu</h1>
+  <div id="menuList"></div>
+
+  <button onclick="showBill()">🧾 Show Final Bill</button>
+  <div id="bill"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
